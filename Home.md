@@ -1,6 +1,6 @@
 Welcome to the CIS wiki! On this Github page you find the frontend code for the project. Ready-to-use files are in Build folder. 
 
-You can view the prototype on [Hammer-page](hammr.co/3893879). All the components will be collected on the Theme-page.
+You can view the prototype on [Hammer-page](http://hammr.co/3893879). All the components will be collected on the Theme-page.
 
 ## Good habits
 Javascript belongs to external javascript file, css to css file. Don't use !important in css, don't write inline css. 
