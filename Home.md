@@ -3,4 +3,8 @@ Welcome to the CIS wiki! On this Github page you find the frontend code for the 
 You can view the prototype on [Hammer-page](hammr.co/3893879). All the components will be collected on the Theme-page.
 
 ## Good habits
-Javascript belongs to external javascript file, css to css file. Don't use !important in css, don't write inline css.
+Javascript belongs to external javascript file, css to css file. Don't use !important in css, don't write inline css. 
+
+## Commiting a change
+To commit a change, go click on the file you want to edit, then click on the pen icon. Now you can propose your change. Please add a description why the change is needed.
+NB! Do not make changes in Build catalogue - it will be overwritten.
