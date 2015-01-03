@@ -10,3 +10,6 @@ Javascript belongs to external javascript file, css to css file. Don't use !impo
 ## Commiting a change
 To commit a change, go click on the file you want to edit, then click on the pen icon. Now you can propose your change. Please add a description why the change is needed.
 NB! Do not make changes in Build catalogue - it will be overwritten.
+
+## Filing an issue
+You can file issue under exclamation icon on the right. 
