@@ -1,0 +1,1 @@
+We use classes for design. Id-s are for javascript or testing. We don't mix design classes with javascript classes. If you have to use class for javascript, add prefix `js-`. It is ok to use many classes on one tag.
