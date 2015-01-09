@@ -1,1 +1,3 @@
-We use classes for design. Id-s are for javascript or testing. We don't mix design classes with javascript classes. If you have to use class for javascript, add prefix `js-`. It is ok to use many classes on one tag.
+`Build` is the catalogue for final html-s. I would suggest to digg into actual file system as it repeats in final html-s.
+Projects structure is pretty much self-explanatory: in the upper level there are pages. `includes` contains components to include, per page or general if it is a snippet or general component. `exp-` means experimental, `bs-` means from Bootstrap.
+Each main page gets body class via variable, same as title (for every case like testing).
